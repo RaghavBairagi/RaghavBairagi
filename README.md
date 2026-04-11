@@ -1,8 +1,114 @@
-# 💫 About Me:
-<br> I am currently working on Machine Learning, AI-based projects, and Web Development.<br><br> I am looking to collaborate on beginner to intermediate ML, AI, and Web Development projects.<br><br> I am looking for help with advanced Machine Learning concepts and real-world AI projects.<br><br> I am currently learning Machine Learning, Artificial Intelligence, Web Development, and GATE exam concepts.<br><br> Ask me about basics of Python, ML algorithms, AI concepts, Web Development, and GATE preparation.<br><br> I enjoy learning new technologies and solving logical problems.
 
 
-## 🌐 Socials:
+## 🌐 Socials:<!-- 🔥 PREMIUM GITHUB README -->
+
+<h1 align="center">Hi 👋, I'm Raghav Bairagi</h1>
+<h3 align="center">🚀 Machine Learning Enthusiast | 💻 Software Developer | 🎓 B.Tech IT</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Machine+Learning+Developer;AI+%7C+Data+Science+Enthusiast;Open+Source+Learner;Future+Software+Engineer&center=true&width=500&height=45">
+</p>
+
+---
+
+## 🚀 About Me  
+- 🎓 B.Tech in Computer Science(CGPA: 8.87)  
+- 🤖 Passionate about Machine Learning & AI  
+- 💡 Love building real-world AI solutions  
+- 📚 Currently preparing for **placements + GATE 2027**  
+- ⚡ Always learning new technologies  
+
+---
+
+## 🛠️ Tech Stack  
+
+### 💻 Languages  
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql)
+
+### 🤖 AI / ML  
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
+
+### 📊 Data Science  
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+
+### ⚙️ Tools  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code)
+
+---
+
+## 💼 Experience  
+🧠 **Machine Learning Intern — Samyak Institute**  
+- Built multiple ML & DL projects  
+- Hands-on experience with real-world datasets  
+
+---
+
+## 📌 Projects  
+
+### 🖼️ AI vs Real Image Classification  
+✔️ CNN-based deep learning model  
+✔️ Detects AI-generated vs real images  
+
+### ⏱️ Study Hour Detection App  
+✔️ Built with OpenCV & Python  
+✔️ Tracks student productivity automatically  
+
+### 📧 Email Spam Detection  
+✔️ NLP-based classification model  
+✔️ High accuracy with ML algorithms  
+
+### 🌦️ World Weather Prediction  
+✔️ Regression-based prediction system  
+✔️ Forecasts weather trends  
+
+
+---
+
+## 📊 GitHub Stats  
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="150">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" height="150">
+</p>
+
+---
+
+## 🏆 Achievements  
+- 🥇 Smart India Hackathon  
+- 📜 IIT Bombay Programming Certifications  
+- 🎓 NPTEL Certified  
+
+---
+
+## 🌐 Connect With Me  
+
+<p align="center">
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Raghav_Bairagi-blue?style=for-the-badge&logo=linkedin">
+  </a>
+  <a href="mailto:raghavbairagi254@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail">
+  </a>
+</p>
+
+---
+
+## ⚡ Fun Fact  
+💡 I believe AI can solve real-world problems and I'm working to be part of that future 🚀  
+
+---
+
+<!-- ⭐ IMPORTANT -->
+<!-- Replace YOUR_USERNAME with your GitHub username -->
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:raghavbairagi254@gmail.com) 
 
 # 💻 Tech Stack:
